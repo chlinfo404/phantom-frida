@@ -6,11 +6,11 @@ on:
       frida_version:
         description: 'Frida version (e.g. 17.7.2)'
         required: true
-        default: '17.7.2'
+        default: '16.5.2'
       custom_name:
         description: 'Custom name (replaces "frida" everywhere)'
         required: true
-        default: 'ajeossida'
+        default: 'crazida'
       arch:
         description: 'Target architecture(s)'
         required: true
@@ -24,7 +24,7 @@ on:
       port:
         description: 'Custom port (empty = keep 27042)'
         required: false
-        default: ''
+        default: '19091'
       extended:
         description: 'Extended anti-detection (D-Bus, symbols, binary sweep)'
         required: false
